@@ -1,0 +1,12 @@
+# Task 4: ConfigMap holding the MySQL database name, username and password.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mysql-config
+  labels:
+    app: mysql
+data:
+  MYSQL_DATABASE: hellodb
+  MYSQL_USER: appuser
+  MYSQL_PASSWORD: apppass123
+  MYSQL_ROOT_PASSWORD: rootpass123
